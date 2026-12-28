@@ -1,0 +1,2 @@
+# Ride-data-platform-late-fare-upserts-and-feature-parity
+Problem: Trip fares, driver payouts and tax adjustments can arrive hours or days after a ride ends. A traditional data lake can't update single rows, so whole daily partitions get rewritten. That costs compute and leaves analytics stale.  Uber created Apache Hudi for row-level upserts, incremental pulls and rollback on cloud object storage.
